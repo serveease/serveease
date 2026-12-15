@@ -1,0 +1,4 @@
+
+/* Desktop circular cursor; native text and touch interactions retained. */
+@media (hover:hover) and (pointer:fine){html,body,body *{cursor:url('cursor-blue.png') 16 16,auto!important}body a,body a *,body button,body button *,body [onclick],body [onclick] *,body select,body summary,body label[for]{cursor:url('cursor-hover.png') 16 16,pointer!important}body input:not([type=checkbox]):not([type=radio]),body textarea,body [contenteditable=true]{cursor:text!important}body input[type=checkbox],body input[type=radio]{cursor:pointer!important}a,button{transition:filter .18s ease}a:hover,button:hover{filter:brightness(1.08)}}
+.logo.se-brand .logo-text{flex-shrink:0;white-space:nowrap}

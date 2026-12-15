@@ -25,7 +25,7 @@
  if(loader && !loader.classList.contains('slide-up')) {
    const watcher = new MutationObserver(() => { if(loader.classList.contains('slide-up')) {watcher.disconnect(); setTimeout(enable,850);} });
    watcher.observe(loader,{attributes:true,attributeFilter:['class']});
-   setTimeout(enable,5000);
+   setTimeout(enable,6500);
  } else { setTimeout(enable,850); }
  if ('IntersectionObserver' in window) { observer = new IntersectionObserver(run,{threshold:0.1}); observer.observe(section); }
  window.addEventListener('scroll',run,{passive:true}); window.addEventListener('resize',run);

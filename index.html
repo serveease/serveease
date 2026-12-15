@@ -1205,7 +1205,8 @@ img:hover {
       to { opacity: 1; transform: translateY(0); }
     }
     </style>
-<link href="premium.css" rel="stylesheet"/></head>
+<link href="premium.css" rel="stylesheet"/><link rel="stylesheet" href="cursor.css"/>
+<style>#preloader{background:#fff;transition:opacity .45s ease,visibility .45s; }#preloader.slide-up{transform:none;opacity:0;visibility:hidden}.loader-content{color:#123a91;animation:none}.loader-logo{width:90px;height:90px;filter:none;animation:none}.brand-name{color:#123a91}.brand-sub{color:#174ca3}.counter-wrapper{position:relative;width:140px;height:140px;margin:24px auto;color:#174ca3;display:grid;place-items:center;font-size:3rem;letter-spacing:0}.counter-wrapper svg{position:absolute;inset:0;width:100%;height:100%}.counter-wrapper span{position:relative}@media(prefers-reduced-motion:reduce){#preloader{display:none}}</style><noscript><style>#preloader{display:none}</style></noscript></head>
 <body>
 <!-- Luxury Blue & White Preloader -->
 <div id="preloader">
@@ -1213,13 +1214,7 @@ img:hover {
 <img alt="Serve Ease" class="loader-logo" onerror="this.style.display='none'" src="logo.png"/>
 <h2 class="brand-name">SERVE EASE</h2>
 <p class="brand-sub">Business Solutions</p>
-<div class="counter-wrapper">
-<span id="loader-percent">0</span>%
-      </div>
-<div class="progress-bar-bg">
-<div class="progress-bar-fill" id="progress-fill"></div>
-</div>
-<div class="loader-status" id="loader-status">Initializing...</div>
+<div class="counter-wrapper"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="none" stroke="#e0e8f6" stroke-width="4"/><circle id="progress-ring" cx="60" cy="60" r="54" fill="none" stroke="#174ca3" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 60 60)"/></svg><span id="loader-percent">10</span></div>
 </div>
 </div>
 <!-- Header Navigation -->
@@ -1232,7 +1227,7 @@ img:hover {
 <span class="logo-title">Serve Ease</span>
 <span class="logo-sub">BUSINESS SOLUTIONS</span>
 </div>
-<span><strong>SERVE EASE</strong><span>BUSINESS SOLUTIONS</span></span></a>
+</a>
 <nav>
 <ul>
 <li><a class="active" id="nav-home" onclick="showView('home')">Home</a></li>
@@ -2502,32 +2497,7 @@ img:hover {
             renderScrollCards(filtered);
         }
     </script>
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-      let count = 0;
-      const percentText = document.getElementById("loader-percent");
-      const progressFill = document.getElementById("progress-fill");
-      const statusText = document.getElementById("loader-status");
-      const preloader = document.getElementById("preloader");
-
-      const interval = setInterval(() => {
-        count++;
-        percentText.innerText = count;
-        progressFill.style.width = count + "%";
-
-        if (count === 30) statusText.innerText = "Loading Corporate Services...";
-        if (count === 70) statusText.innerText = "Preparing Experience...";
-        if (count === 95) statusText.innerText = "Welcome to Serve Ease";
-
-        if (count >= 100) {
-          clearInterval(interval);
-          setTimeout(() => {
-            preloader.classList.add("slide-up");
-          }, 350);
-        }
-      }, 22);
-    });
-  </script>
+<script src="opening-countdown.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
     const sections = document.querySelectorAll("section:not(.hero-split-section)");
