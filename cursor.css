@@ -1,4 +1,13 @@
-
-/* Desktop circular cursor; native text and touch interactions retained. */
-@media (hover:hover) and (pointer:fine){html,body,body *{cursor:url('cursor-blue.png') 16 16,auto!important}body a,body a *,body button,body button *,body [onclick],body [onclick] *,body select,body summary,body label[for]{cursor:url('cursor-hover.png') 16 16,pointer!important}body input:not([type=checkbox]):not([type=radio]),body textarea,body [contenteditable=true]{cursor:text!important}body input[type=checkbox],body input[type=radio]{cursor:pointer!important}a,button{transition:filter .18s ease}a:hover,button:hover{filter:brightness(1.08)}}
+/* Adaptive blue glow cursor, desktop only. */
 .logo.se-brand .logo-text{flex-shrink:0;white-space:nowrap}
+.se-gold-cursor{display:none;position:fixed;left:0;top:0;pointer-events:none;z-index:2147483647;transform:translate(-50%,-50%);border-radius:50%;}
+@media (hover:hover) and (pointer:fine){
+html.se-cursor-active,html.se-cursor-active body,html.se-cursor-active body *{cursor:none!important}
+html.se-cursor-active input:not([type=checkbox]):not([type=radio]),html.se-cursor-active textarea,html.se-cursor-active [contenteditable=true]{cursor:text!important}
+html.se-cursor-active .se-gold-cursor{display:block}
+.se-gold-dot{width:9px;height:9px;background:var(--se-dot);box-shadow:0 0 12px 4px var(--se-glow);}
+.se-gold-ring{width:46px;height:46px;border:1px solid var(--se-ring);box-shadow:0 0 20px var(--se-halo),inset 0 0 16px var(--se-inner);transition:width .2s,height .2s,border-color .2s;}
+.se-gold-ring.is-hover{width:60px;height:60px;border-color:var(--se-dot);}
+}
+
+:root{--se-dot:#174ca3;--se-glow:#2458c570;--se-ring:#174ca380;--se-halo:#2458c530;--se-inner:#2458c515} :root.se-cursor-dark{--se-dot:#b5e5ff;--se-glow:#82ceff80;--se-ring:#b5e5ff90;--se-halo:#82ceff40;--se-inner:#82ceff20}
