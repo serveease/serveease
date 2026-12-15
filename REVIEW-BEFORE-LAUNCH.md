@@ -8,3 +8,5 @@
 V3: Existing photographs reused as illustrative imagery. Removed homepage statistics and client avatars; other existing service claims require verification. Roadmap is proposed. Browser testing and email integration remain pending.
 
 V4: Restored four statistics at user request, with 2.5-second count-up after loader and first visibility. Values supplied by user screenshot; verify before publishing. Reduced-motion users see final values.
+
+V5: Partnership form prepares a mailto draft only. No backend or delivery confirmation. Worldwide markets are prospective. Test in browser and confirm privacy wording before launch.
