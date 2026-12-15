@@ -4,3 +4,7 @@
 - Confirm CR and trade licence, future project status and privacy practices. Legal pages are drafts, not legal clearance.
 - Deploy to a separate Vercel preview project first. The old catch-all rewrite was removed so new static pages resolve. Test legacy URLs and all forms before switching domain.
 - New partnership links open email; no database or admin dashboard added.
+
+V3: Existing photographs reused as illustrative imagery. Removed homepage statistics and client avatars; other existing service claims require verification. Roadmap is proposed. Browser testing and email integration remain pending.
+
+V4: Restored four statistics at user request, with 2.5-second count-up after loader and first visibility. Values supplied by user screenshot; verify before publishing. Reduced-motion users see final values.
