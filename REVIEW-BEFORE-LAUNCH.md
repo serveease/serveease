@@ -1,0 +1,6 @@
+# Preview only — management review required
+- Original service views and scripts retained; legacy claims have not been individually verified. Review all existing service claims, statistics, legal and licensing statements before publication.
+- Contact details updated to confirmed address, email and both phone numbers. Verify map coordinates before adding them.
+- Confirm CR and trade licence, future project status and privacy practices. Legal pages are drafts, not legal clearance.
+- Deploy to a separate Vercel preview project first. The old catch-all rewrite was removed so new static pages resolve. Test legacy URLs and all forms before switching domain.
+- New partnership links open email; no database or admin dashboard added.
