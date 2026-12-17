@@ -1215,6 +1215,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 </style>
 
 <link rel="stylesheet" href="celebrations.css"/>
+<link rel="stylesheet" href="homepage-celebrations.css"/>
 </head>
 <body>
 <!-- Luxury Blue & White Preloader -->
@@ -1266,7 +1267,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <a onclick="openDetail('moph-approval')">MOPH Food &amp; Hygiene Approval</a>
 </div>
 </li>
-<li><a href="celebrations.html" style="color:#a72a50;font-weight:800">🌍 Celebrations</a></li><li><a href="global.html">Global Vision 2034</a></li><li><a href="partnerships.html">Partnerships</a></li><li><a id="nav-contact" onclick="showView('contact')">Contact Us</a></li>
+<li><a id="nav-celebrations" onclick="showView('home', 'se-home-celebration')" style="color:#a72a50;font-weight:800;cursor:pointer">🌍 Celebrations</a></li><li><a href="global.html">Global Vision 2034</a></li><li><a href="partnerships.html">Partnerships</a></li><li><a id="nav-contact" onclick="showView('contact')">Contact Us</a></li>
 </ul>
 </nav>
 <button class="btn-book" onclick="showView('contact')">Book Now</button>
@@ -1275,8 +1276,6 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <div id="se-celebration-banner" aria-live="polite" hidden></div>
 <!-- ================= HOME VIEW ================= -->
 <main class="view-section active" id="view-home">
-<section id="se-home-celebration" class="se-home-celebration" hidden aria-label="Today's celebration"><div class="se-celebration-image" id="se-home-celebration-image"></div><div class="se-celebration-shade"></div><div class="se-celebration-content"><div class="se-celebration-flag">🇶🇦 &nbsp; SERVE EASE BUSINESS SOLUTIONS</div><div class="se-celebration-eyebrow">CELEBRATING TOGETHER WORLDWIDE</div><h2 id="se-home-celebration-title"></h2><p id="se-home-celebration-quote"></p><a href="celebrations.html" class="se-celebration-cta">Explore All Celebrations →</a></div></section>
-
 <!-- Modern Split Hero Section with Instant Optimized Video & Collage -->
 <section class="hero-split-section" style="background-image: url('hero-bg.jpg'); background-size: cover; background-position: center; position: relative;">
 <div class="hero-video-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(7, 25, 61, 0.75); z-index: 1;"></div>
@@ -1303,6 +1302,20 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 </div>
 </div>
 </div>
+</section>
+<!-- Worldwide Celebrations: second section on HOME, directly below the hero -->
+<section id="se-home-celebration" class="se-celebration-home" aria-label="Worldwide celebrations">
+ <div class="se-celebration-photo" id="se-home-celebration-image"></div><div class="se-celebration-overlay"></div>
+ <div class="se-celebration-inner">
+  <div class="se-celebration-copy"><span class="se-celebration-kicker">🌍 SERVE EASE BUSINESS SOLUTIONS · WORLDWIDE CELEBRATIONS</span>
+   <div class="se-celebration-flag" id="se-celebration-flag">🇶🇦 🇮🇳 🇦🇪 🇸🇦 🇧🇭 🇰🇼 🇴🇲</div>
+   <p class="se-celebration-eyebrow" id="se-celebration-eyebrow">CELEBRATING TOGETHER, ACROSS BORDERS</p>
+   <h2 id="se-home-celebration-title">Celebrating the World Together</h2>
+   <p id="se-home-celebration-quote">Honouring the people, cultures and milestones that bring our global community together. — Serve Ease Business Solutions</p>
+   <div class="se-celebration-buttons"><a class="se-celebration-cta" href="celebrations.html">Explore Celebration Calendar ↗</a><a class="se-celebration-cta secondary" href="#se-upcoming-celebrations">Upcoming Celebrations ↓</a></div>
+  </div>
+  <div class="se-celebration-side" id="se-upcoming-celebrations"><h3>Upcoming Celebrations</h3><p class="se-celebration-small">Automatically updated using Qatar local date</p><div id="se-celebration-upcoming-list" aria-live="polite"></div></div>
+ </div>
 </section>
 <!-- Experience, Clients & Satisfaction Counter Section -->
 <section aria-label="Company statistics" class="se-stats" id="stats-section"><div class="se-stats-grid"><div class="se-stat"><strong><span class="count-up" data-target="1500">1,500</span>+</strong><span>Happy Customers</span></div><div class="se-stat"><strong><span class="count-up" data-target="3">3</span>+</strong><span>Years Experience</span></div><div class="se-stat"><strong><span class="count-up" data-target="194">194</span>+</strong><span>Business Activities</span></div><div class="se-stat"><strong><span class="count-up" data-target="99">99</span>%</strong><span>Client Satisfaction</span></div></div></section>
@@ -2548,4 +2561,4 @@ document.addEventListener("DOMContentLoaded", () => {
     }, { passive: true });
 });
 </script>
-<script src="golden-cursor.js?v=10" defer></script><script src="celebration-data.js"></script><script src="celebrations.js"></script></body></html>
+<script src="golden-cursor.js?v=10" defer></script><script src="celebration-data.js"></script><script src="homepage-celebrations.js"></script></body></html>
