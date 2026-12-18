@@ -12,3 +12,5 @@ V4: Restored four statistics at user request, with 2.5-second count-up after loa
 V5: Partnership form prepares a mailto draft only. No backend or delivery confirmation. Worldwide markets are prospective. Test in browser and confirm privacy wording before launch.
 
 V7: All 14 HTML pages checked for exactly one original header logo. Homepage countdown 10 to 1 over five seconds; internal pages have no loader. Reduced-motion preference skips animation. Browser testing pending.
+
+December 18 update: See WEBSITE-UPDATE-README.md for the removed public CR number, local animated commerce demo, sharing controls, illustrative categories and verification limitations.
