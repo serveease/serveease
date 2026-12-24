@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Celebrations Admin | Serve Ease</title><link rel="stylesheet" href="celebration-admin.css"></head>
+<body class="ca-page">
+<header class="ca-header"><a class="ca-brand" href="index.html"><img src="logo.png" alt="Serve Ease"><span>Serve Ease<small>Business Solutions</small></span></a><nav><a href="celebrations.html" target="_blank" rel="noopener">View public calendar ↗</a><button type="button" id="logout" hidden>Sign out</button></nav></header>
+<main class="ca-wrap">
+<div id="setup-panel" class="ca-login ca-card"><div class="ca-kicker">GLOBAL CELEBRATIONS</div><h1>Celebration administration</h1><p id="connection-message">Connect the Supabase project using the setup guide before signing in.</p><form id="login-form" hidden><label>Email<input type="email" id="login-email" autocomplete="username" required></label><label>Password<input type="password" id="login-password" autocomplete="current-password" required></label><button class="ca-primary" type="submit" id="login-submit">Sign in</button></form><p id="login-status" class="ca-status" role="status"></p></div>
+<div id="admin-panel" hidden>
+  <div class="ca-title"><div><div class="ca-kicker">SERVE EASE · GLOBAL CELEBRATIONS</div><h1>Celebration Manager</h1><p>Manage greetings, images and publication dates.</p></div><span class="ca-account" id="account"></span></div>
+  <div class="ca-metrics"><article><span>Calendar entries</span><strong id="count-calendar">0</strong></article><article><span>Published entries</span><strong id="count-published">0</strong></article><article><span>Drafts and scheduled</span><strong id="count-pending">0</strong></article></div>
+  <div class="ca-layout">
+    <aside class="ca-card ca-sidebar"><div class="ca-sidebar-head"><h2>Celebrations</h2><button class="ca-primary ca-small" id="new-event" type="button">+ Add new</button></div><label class="ca-label">Find a celebration<input id="admin-search" type="search" placeholder="Search name or country"></label><div id="admin-list" class="ca-list"></div></aside>
+    <section class="ca-card ca-editor"><div class="ca-editor-head"><div><div class="ca-kicker" id="form-kind">NEW CELEBRATION</div><h2 id="form-title">Create a greeting</h2></div><span class="ca-tag" id="form-state">Draft</span></div>
+      <form id="event-form">
+      <fieldset id="event-fields">
+        <div class="ca-fields"><label>Celebration name<input id="event-title" required maxlength="150" placeholder="Christmas Day"></label><label>Country or region<input id="event-region" list="region-options" required maxlength="80" placeholder="Worldwide"><datalist id="region-options"><option value="Worldwide"><option value="Qatar"><option value="India"><option value="UAE"><option value="Saudi Arabia"><option value="United Kingdom"><option value="United States"><option value="Oman"><option value="Kuwait"><option value="Bahrain"></datalist></label><label>Celebration date<input id="event-date" type="date" required></label><label>Icon or flag<input id="event-emoji" maxlength="16" placeholder="🌍" value="🌍"></label></div>
+        <label class="ca-checkbox"><input type="checkbox" id="event-annual" checked> Repeat every year on the same date</label>
+        <label>Greeting message<textarea id="event-greeting" rows="4" required maxlength="1200" placeholder="Best wishes from Serve Ease Business Solutions."></textarea></label>
+        <div class="ca-fields"><label>Visibility<select id="event-status"><option value="draft">Draft</option><option value="published">Published or scheduled</option></select></label><label>Publish date and time (Qatar)<input type="datetime-local" id="event-publish" required></label></div>
+        <p class="ca-note">A published entry appears in the calendar from its publish time. The main greeting appears automatically on its celebration date. Draft changes are private; a built in calendar greeting may still appear.</p>
+        <div class="ca-media"><div><h3>Celebration posters and photos</h3><p>Upload up to 6 JPG, PNG or WEBP images, up to 5 MB each. The first image is the featured poster.</p></div><label class="ca-upload"><span class="ca-upload-icon" aria-hidden="true">＋</span><strong>Select photos</strong><small>Choose image files from your computer</small><input type="file" id="event-files" accept="image/jpeg,image/png,image/webp" multiple></label><div class="ca-photo-grid" id="photo-preview"></div></div>
+      </fieldset>
+      <div class="ca-actions"><button class="ca-danger" type="button" id="delete-event" hidden>Remove saved entry</button><button type="submit" id="save-event" class="ca-primary">Save celebration</button></div>
+      <p id="editor-status" class="ca-status" role="status"></p>
+      </form>
+    </section>
+  </div>
+</div>
+</main><footer class="ca-footer">Serve Ease Business Solutions · Doha, Qatar</footer>
+<script src="celebration-data.js?v=20261224"></script><script src="celebration-config.js?v=20261224"></script><script src="celebration-cloud.js?v=20261224"></script><script src="celebration-admin.js?v=20261224"></script>
+</body></html>

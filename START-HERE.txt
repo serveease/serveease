@@ -1,0 +1,98 @@
+SERVE EASE GLOBAL CELEBRATIONS
+Website and secure photo administration update
+
+The website folder contains only the replacement/additional files for the
+existing serveeasebs.com project. You do NOT need to replace the entire site.
+
+PART 1: Publish the calendar and Christmas poster now
+1. Extract this ZIP.
+2. Open the existing GitHub repository and navigate to its website root.
+3. Upload the CONTENTS of website/ to the root. Do not upload the website
+   wrapper folder itself.
+4. In the existing celebration-assets folder, add christmas.webp from the
+   supplied website/celebration-assets folder. Keep all other existing images.
+5. Commit to the appropriate branch and verify the Vercel preview before going
+   live. Only the celebrations files are changed; index.html and other service
+   pages are not replaced. The original logo.png and hero-bg.jpg are reused.
+6. Visit https://serveeasebs.com/celebrations.html?preview=christmas
+   and check the new gallery, full poster and share buttons.
+   The homepage automatically presents Christmas on 25 December and
+   shows the next calendar occasion after that. New Year's Eve is now also
+   included. Dates are calculated using Qatar time.
+
+PART 2: Connect the secure photo upload dashboard
+The admin UI is functional code but requires your actual Supabase project.
+Create a separate project for celebrations instead of reusing the ERP database.
+
+1. In Supabase SQL Editor, run setup/01_SUPABASE_SETUP.sql.
+   DO NOT upload the setup SQL files to the public website repository.
+2. In Authentication > Users, create an admin user with a strong unique
+   password. Disable public account signup if possible.
+3. Open setup/02_GRANT_ADMIN.sql, replace the example email with the actual
+   admin email, then run it in SQL Editor. Only authorized IDs can manage
+   celebrations and posters. The role is not assigned in the browser.
+4. In your project's Connect/API settings, copy the project URL and public
+   publishable key (or legacy anon key). Edit celebration-config.js:
+       window.SERVE_EASE_CELEBRATION_CONFIG = {
+         url: "https://YOUR_PROJECT.supabase.co",
+         publishableKey: "YOUR_PUBLIC_PUBLISHABLE_KEY"
+       };
+   NEVER include the service role key, secret key, database password or
+   an administrator password in any frontend or GitHub file.
+5. Commit the configured celebration-config.js to the website repository.
+6. Open https://serveeasebs.com/celebration-admin.html and sign in.
+
+PART 3: How to manage celebrations
+- Search an existing built in occasion or click Add new.
+- Specify name, country or region, date, icon, greeting and whether it repeats.
+- Add up to 6 JPG, PNG or WEBP files (5 MB maximum each). The first is featured.
+- Save as Draft, or choose Published or scheduled and specify the publish
+  date/time in Qatar. A published entry can appear in the calendar before the
+  event date; the homepage switches to the greeting on the event date.
+- Public visitors see only published cloud entries whose publication time has
+  arrived. The calendar automatically refreshes approximately every 5 minutes
+  while a page is open; refreshing the page also checks for published data.
+- Editing a built in event saves an override. If it is a draft, the default
+  public greeting remains visible until the override is published. Removing a
+  saved override restores the built in version.
+- Unpublish a new cloud event by saving it as a draft. Photos are held in a
+  private bucket; only published pictures are accessible to public visitors.
+  Previously issued image links may remain accessible until their 15 minute
+  expiry. Administrators should avoid uploading sensitive private content.
+- Movable religious festivals should be added as date-specific entries after
+  their dates are confirmed. The Qatar Sports Day fallback computes the
+  second Tuesday of February; its admin form defaults to a one-time override.
+
+PART 4: Before production
+The public fallback includes 104 events, with 64 region categories including
+Worldwide. This is a curated calendar, not every country or every holiday.
+Selected fixed national-day dates were checked against diplomatic protocol
+lists. Confirm future date changes before publishing. The preexisting
+international observances were retained; they were not all independently
+reverified. The supplied Christmas poster is unchanged.
+The static fallback works even when Supabase is not connected.
+JavaScript syntax, date calculations, calendar merging, static page links,
+and configuration paths have been tested locally. This workspace does not
+have a working local browser executable or a connected live Supabase project.
+Before launch, perform the live authorization and upload checks below:
+  A. Open admin without signing in: no management access.
+  B. Sign in as a normal non-allowlisted account: management attempt denied.
+  C. Authorized admin creates a draft with an image: draft and its poster
+     must not be accessible through the anonymous/public client.
+  D. Publish a test event: check anonymous browsing, share link and poster.
+  E. Schedule another event for later: confirm the public calendar releases
+     it only when the publish time arrives. Check mobile and desktop layouts.
+  F. Remove test data after checking.
+
+Sources for expanded national-day calendar and technical setup:
+- Qatar Ministry of Foreign Affairs, Protocol Department, National Days:
+  https://dp.mofa.gov.qa/en/diplomatic-missions/national-days
+- Government of Sweden, Ministry for Foreign Affairs, National Days:
+  https://www.government.se/globalassets/government/dokument/utrikesdepartementet/diplomatportalen/national-days/national-days-20240618.pdf
+- Oman 2025 amendment (20 November retained for the Oman celebration):
+  https://decree.om/2025/rd20250015/
+- Supabase RLS: https://supabase.com/docs/guides/database/postgres/row-level-security
+- Supabase Storage access control:
+  https://supabase.com/docs/guides/storage/security/access-control
+- Supabase sign in:
+  https://supabase.com/docs/reference/javascript/auth-signinwithpassword
