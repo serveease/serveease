@@ -63,3 +63,8 @@ PINNE CHEYYENDATHU (SEO valaran)
 - info@serveeasebs.com pole company email undakkuka (Gmail maattuka).
 - Blog thudanguka: "company formation cost in Qatar" pole aalukal search
   cheyyunna vishayangal.
+
+--- V2 UPDATE (photos) ---
+Ella service/approval page cards-ilum photos add cheythu (114 card photos + 15 hero photos, images/ folder-il webp aayi).
+Homepage approval cards-ilum photos undu. Academy/legal/privacy/terms pole ulla pages-ilum photo strip add cheythu.
+GitHub-il upload cheyyumbol images folder-um koode upload cheyyanam, illengil photos kanilla.
