@@ -32,5 +32,19 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/images/cards/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/images/hero/:file",
+      "destination": "/hero/:file"
+    },
+    {
+      "source": "/images/:file",
+      "destination": "/:file"
+    }
   ]
 }
