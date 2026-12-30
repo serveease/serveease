@@ -1110,107 +1110,9 @@ img:hover {
     z-index: 5;
     position: relative;
 }
-     #preloader {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle at center, #0c2d5e 0%, #051630 100%);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      z-index: 99999;
-      transition: transform 0.85s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.6s ease;
-    }
-
-    #preloader.slide-up {
-      transform: translateY(-100%);
-      pointer-events: none;
-    }
-
-    .loader-content {
-      text-align: center;
-      color: #ffffff;
-      font-family: 'Segoe UI', Roboto, sans-serif;
-      animation: fadeInUp 0.8s ease forwards;
-    }
-
-    .loader-logo {
-      width: 72px;
-      height: 72px;
-      object-fit: contain;
-      margin: 0 auto 16px;
-      display: block;
-      filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.28));
-      animation: logoPulse 2s infinite ease-in-out;
-    }
-
-    .brand-name {
-      font-size: 1.65rem;
-      letter-spacing: 6px;
-      margin: 0 0 4px;
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .brand-sub {
-      font-size: 0.72rem;
-      letter-spacing: 4px;
-      color: #9ec5ff;
-      margin-bottom: 28px;
-      text-transform: uppercase;
-    }
-
-    .counter-wrapper {
-      font-size: 3.2rem;
-      font-weight: 300;
-      letter-spacing: 2px;
-      margin-bottom: 14px;
-      color: #ffffff;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .counter-wrapper span {
-      font-weight: 700;
-    }
-
-    .progress-bar-bg {
-      width: 280px;
-      height: 3px;
-      background-color: rgba(255, 255, 255, 0.18);
-      border-radius: 3px;
-      overflow: hidden;
-      margin: 0 auto 14px;
-    }
-
-    .progress-bar-fill {
-      width: 0%;
-      height: 100%;
-      background: linear-gradient(90deg, #60a5fa, #ffffff, #dbeafe);
-      box-shadow: 0 0 14px rgba(255, 255, 255, 0.75);
-      transition: width 0.08s linear;
-    }
-
-    .loader-status {
-      font-size: 0.75rem;
-      letter-spacing: 2px;
-      color: rgba(255, 255, 255, 0.72);
-      text-transform: uppercase;
-    }
-
-    @keyframes logoPulse {
-      0%, 100% { transform: scale(1); opacity: 0.92; }
-      50% { transform: scale(1.06); opacity: 1; }
-    }
-
-    @keyframes fadeInUp {
-      from { opacity: 0; transform: translateY(18px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
     </style>
 <link href="premium.css" rel="stylesheet"/><link rel="stylesheet" href="cursor.css?v=10"/>
-<style>#preloader{background:#fff;transition:opacity .45s ease,visibility .45s; }#preloader.slide-up{transform:none;opacity:0;visibility:hidden}.loader-content{color:#123a91;animation:none}.loader-logo{width:90px;height:90px;filter:none;animation:none}.brand-name{color:#123a91}.brand-sub{color:#174ca3}.counter-wrapper{position:relative;width:140px;height:140px;margin:24px auto;color:#174ca3;display:grid;place-items:center;font-size:3rem;letter-spacing:0}.counter-wrapper svg{position:absolute;inset:0;width:100%;height:100%}.counter-wrapper span{position:relative}@media(prefers-reduced-motion:reduce){#preloader{display:none}}</style><noscript><style>#preloader{display:none}</style></noscript><style id="serve-ease-blue-footer">
+<style id="serve-ease-blue-footer">
 footer {background:#0c254e !important;color:#fff !important;border-top:3px solid #2455a4 !important;}
 footer p,footer span,footer li,footer h4,footer strong,footer a,footer .footer-bottom {color:#fff !important;}
 footer a:hover,footer a:focus-visible {color:#b9dcff !important;text-decoration:underline;}
@@ -1222,17 +1124,17 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <link rel="stylesheet" href="homepage-celebrations.css"/>
 <link rel="stylesheet" href="ecommerce-demo.css"/>
 <link rel="stylesheet" href="celebration-share.css"/>
+<style id="se-cards-text">
+/* Cards: visible description text, no empty white board */
+.card{color:#142b4c}
+.card p{color:var(--text-muted,#52657f);line-height:1.6}
+.service-img-card{justify-content:flex-start}
+.service-img-card-header{margin-bottom:8px}
+.service-img-card p{color:var(--text-muted,#52657f);font-size:14px;line-height:1.55;margin:0 0 14px}
+.service-thumb-box{height:170px;margin-top:auto}
+</style>
 </head>
 <body>
-<!-- Luxury Blue & White Preloader -->
-<div id="preloader">
-<div class="loader-content">
-<img alt="Serve Ease" class="loader-logo" onerror="this.style.display='none'" src="logo.png"/>
-<h2 class="brand-name">SERVE EASE</h2>
-<p class="brand-sub">Business Solutions</p>
-<div class="counter-wrapper"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="none" stroke="#e0e8f6" stroke-width="4"/><circle id="progress-ring" cx="60" cy="60" r="54" fill="none" stroke="#174ca3" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 60 60)"/></svg><span id="loader-percent">10</span></div>
-</div>
-</div>
 <!-- Header Navigation -->
 <header>
 <div class="nav-container">
@@ -1276,8 +1178,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <li><a id="nav-celebrations" onclick="showView('home', 'se-home-celebration')" style="color:#a72a50;font-weight:800;cursor:pointer">🌍 Celebrations</a></li><li><a href="global.html">Global Vision 2034</a></li><li><a href="partnerships.html">Partnerships</a></li><li><a id="nav-contact" href="/contact-us/">Contact Us</a></li>
 </ul>
 </nav>
-<button class="btn-book" onclick="showView('contact')">Book Now</button><style>@media(max-width:1100px){.se-social-head{display:none!important}}</style><span class="se-social-head" style="display:inline-flex;gap:8px;margin-left:12px;vertical-align:middle"><a href="https://www.facebook.com/share/1QSV6C1pNf/" target="_blank" rel="noopener" aria-label="Serve Ease on Facebook" title="Serve Ease on Facebook" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#1877f2;color:#fff;text-decoration:none"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a><a href="https://www.instagram.com/serveease_business" target="_blank" rel="noopener" aria-label="Serve Ease on Instagram" title="Serve Ease on Instagram" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;text-decoration:none"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a><a href="https://www.linkedin.com/company/145663330/" target="_blank" rel="noopener" aria-label="Serve Ease on LinkedIn" title="Serve Ease on LinkedIn" style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#0a66c2;color:#fff;text-decoration:none"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5v11.4z"/></svg></a></span>
-</div>
+<button class="btn-book" onclick="showView('contact')">Book Now</button></div>
 </header>
 <div id="se-celebration-banner" aria-live="polite" hidden></div>
 <!-- ================= HOME VIEW ================= -->
@@ -1400,6 +1301,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <span class="service-dot"></span>
 <h3>Company Formation</h3>
 </div>
+<p>100% foreign-owned WLL and QFC setup, MOCI registration and trade licence coordination in Doha.</p>
 <div class="service-thumb-box">
 <img alt="Company Formation in Qatar" src="photo 2.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -1408,8 +1310,9 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <div class="service-img-card" onclick="location.href='/services/share-transfer-restructuring-qatar/'" style="cursor:pointer">
 <div class="service-img-card-header">
 <span class="service-dot"></span>
-<h3>Share Transfer &amp; Restruct...</h3>
+<h3>Share Transfer &amp; Restructuring</h3>
 </div>
+<p>Share transfers, partner changes and corporate restructuring with complete ministry documentation support.</p>
 <div class="service-thumb-box">
 <img alt="Share Transfer &amp; Restructuring" src="photo 3.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -1420,6 +1323,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <span class="service-dot"></span>
 <h3>Corporate PRO Retainer</h3>
 </div>
+<p>Monthly PRO support for visas, QID, labour cards and government paperwork for your staff.</p>
 <div class="service-thumb-box">
 <img alt="Corporate PRO Retainer" src="photo 4.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -1430,6 +1334,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <span class="service-dot"></span>
 <h3>Legal Translation</h3>
 </div>
+<p>Certified Arabic–English legal translation for contracts, certificates and official documents.</p>
 <div class="service-thumb-box">
 <img alt="Legal Translation Doha" src="photo 5.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -1440,6 +1345,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <span class="service-dot"></span>
 <h3>MOFA Attestation</h3>
 </div>
+<p>MOFA attestation coordination for personal, educational and commercial documents in Qatar.</p>
 <div class="service-thumb-box">
 <img alt="MOFA Attestation Qatar" src="photo 6.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -1450,6 +1356,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <span class="service-dot"></span>
 <h3>Local Partnership</h3>
 </div>
+<p>Qatari sponsorship and joint-venture structuring support for foreign investors entering Qatar.</p>
 <div class="service-thumb-box">
 <img alt="Local Qatari Partnership" src="photo 7.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -1460,6 +1367,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <span class="service-dot"></span>
 <h3>Corporate Banking</h3>
 </div>
+<p>Corporate bank account opening support with document preparation and bank coordination.</p>
 <div class="service-thumb-box">
 <img alt="Corporate Bank Account Opening" src="photo 8.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -1468,8 +1376,9 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
 <div class="service-img-card" onclick="location.href='/services/feasibility-study-business-plan-qatar/'" style="cursor:pointer">
 <div class="service-img-card-header">
 <span class="service-dot"></span>
-<h3>Feasibility Study &amp; Busine...</h3>
+<h3>Feasibility Study &amp; Business Plan</h3>
 </div>
+<p>Feasibility studies and business plans for new projects, licences and bank applications.</p>
 <div class="service-thumb-box">
 <img alt="Feasibility Study &amp; Business Plan" src="photo 9.jpg"/>
 <div class="service-arrow-badge">→</div>
@@ -2608,7 +2517,7 @@ footer .footer-bottom {border-top-color:rgba(255,255,255,.25);}
             renderScrollCards(filtered);
         }
     </script>
-<script src="opening-countdown.js"></script>
+
 <script>
 document.addEventListener("DOMContentLoaded", () => {
     const sections = document.querySelectorAll("section:not(.hero-split-section)");
