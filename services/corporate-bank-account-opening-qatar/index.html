@@ -46,6 +46,41 @@ footer h4{margin-top:0}.small{font-size:13px;opacity:.85}
 input,select,textarea{width:100%;padding:12px;border:1px solid var(--border);border-radius:8px;margin:6px 0 16px;font:inherit}
 label{font-weight:700;font-size:14px}
 iframe.map{width:100%;height:360px;border:0;border-radius:14px}
+</style><style id="se-nav-oneline">
+/* V9: one-line header navigation (desktop), wrapping nav on tablet/mobile */
+header nav a{white-space:nowrap}
+header .dropdown-menu a{white-space:normal}
+@media(min-width:901px){
+header{flex-wrap:nowrap}
+header nav{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(10px,1.1vw,18px)}
+header nav a{font-size:clamp(12.5px,.95vw,14px)}
+header .brand,header .se-brand{flex:0 0 auto;white-space:nowrap}
+header:not(:has(.nav-container)){padding-left:clamp(16px,3vw,48px);padding-right:clamp(16px,3vw,48px);gap:clamp(14px,2vw,32px)}
+header .nav-container{max-width:1680px;margin:0 auto;padding:14px clamp(12px,1.6vw,32px);gap:clamp(10px,1.1vw,24px);flex-wrap:nowrap}
+header .nav-container nav{flex:1 1 auto;min-width:0}
+header .nav-container nav>ul{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:clamp(7px,.8vw,16px);list-style:none}
+header .nav-container nav>ul>li{flex:0 0 auto}
+header .nav-container nav>ul>li>a{white-space:nowrap;font-size:clamp(11px,.9vw,14px);line-height:1.2;padding:8px 0}
+header .nav-container .logo{gap:10px}
+header .nav-container .logo img{width:clamp(42px,3.4vw,52px)!important;height:auto}
+header .nav-container .logo-title{font-size:clamp(15px,1.25vw,18px);white-space:nowrap}
+header .nav-container .logo-sub{white-space:nowrap}
+header .nav-container>.btn-book{flex:0 0 auto;white-space:nowrap;padding:10px clamp(12px,1.2vw,22px);font-size:clamp(12px,.95vw,14px)}
+header .se-social-head{flex:0 0 auto;margin-left:0!important}
+header .se-social-head a{width:clamp(26px,2.2vw,32px)!important;height:clamp(26px,2.2vw,32px)!important}
+}
+@media(max-width:1220px){
+header .nav-container{flex-wrap:wrap;gap:10px 18px}
+header .nav-container nav{order:3;flex:1 0 100%}
+header .nav-container nav>ul{flex-wrap:wrap;justify-content:center;gap:6px 18px}
+header .nav-container nav>ul>li>a{font-size:13px}
+header .nav-container>.btn-book{margin-left:auto}
+}
+@media(max-width:900px){
+header{flex-wrap:wrap}
+header nav{flex-wrap:wrap;gap:8px 16px}
+header .nav-container{padding:12px 16px}
+}
 </style></head><body>
 <header><a class="brand" href="/"><img src="/logo.png" alt="Serve Ease Business Solutions logo"><span><b>Serve Ease</b><span>BUSINESS SOLUTIONS</span></span></a>
 <nav><a href="/">Home</a><a href="/about-us/">About Us</a><a href="/services/company-formation-qatar/">Company Formation</a><a href="/services/corporate-pro-services-qatar/">PRO Services</a><a href="/approvals/baladiya-commercial-license-qatar/">Approvals</a><a href="/global.html">Global Vision 2034</a><a href="/contact-us/">Contact Us</a></nav></header>
