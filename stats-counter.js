@@ -3,7 +3,6 @@
  if (!section) return;
  const counters = [...section.querySelectorAll('[data-target]')];
  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
- counters.forEach(el => el.textContent = '0');
  let started = false, ready = false, observer;
  function run() {
    if (started || !ready) return;
@@ -14,7 +13,7 @@
    const start = performance.now();
    function tick(now) {
      const t = Math.min(1, Math.max(0,(now-start)/2500));
-     const progress = 1 - Math.pow(1-t, 3);
+     const progress = 0.85 + 0.15 * (1 - Math.pow(1-t, 3));
      counters.forEach(el => el.textContent = Math.floor(Number(el.dataset.target)*progress).toLocaleString('en-US'));
      if(t < 1) requestAnimationFrame(tick);
    }
